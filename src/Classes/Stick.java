@@ -16,12 +16,12 @@ public class Stick {
     public static stick makeRandomWeapon(int level) {
 
         int strMin = level; // make weapon hover around a certain str range
-        if(level -3 <= 2){
-            strMin = 2;
+        if(level > 2){
+            strMin = level/2;
         }
 
         if(level>15){ // just start giving absolutely random weapons
-            strMin = 3;
+            strMin = 4;
         }
 
         int stif = level;
@@ -35,7 +35,7 @@ public class Stick {
         }
 
 
-        stick newWeapon = new stick(stickName + " stick", randomNumber(2, stif), randomNumber(strMin-3, level+2));
+        stick newWeapon = new stick(stickName + " stick", randomNumber(2, stif), randomNumber(strMin, level+2));
         return newWeapon;
     }
 

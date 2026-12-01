@@ -27,9 +27,9 @@ public class MiniGames {
         // the goal is to hit the X or near the X when cursor is on it
 
         print("");
-        print("Type anything to stop the 'V' ");
-        print("Try to stop so the 'V' lands on the 'X', landing on the small 'x' is fine to");
-        print("(KEEP THE TYPING CURSOR AT THE BOTTOM OF THE CONSOLE OR IT WONT AUTO SCROLL)");
+        print("Type anything to stop the 'V' ");pause(250);
+        print("Try to stop so the 'V' lands on the 'X', landing on the small 'x' is fine to");pause(250);
+        print("(KEEP THE TYPING CURSOR AT THE BOTTOM OF THE CONSOLE OR IT WONT AUTO SCROLL)");pause(250);
         requireString("Ready? ( type anything to start)");
 
         boolean didHit = false;
@@ -133,9 +133,9 @@ public class MiniGames {
 
         // ask when to start, give intructions too
         print("");
-        print("Type anything to move the '<' to other lane.");
-        print("Move '<' out of the way of incoming 'X'.");
-        print("(KEEP THE TYPING CURSOR AT THE BOTTOM OF THE CONSOLE OR IT WONT AUTO SCROLL)");
+        print("Type anything to move the '<' to other lane.");pause(250);
+        print("Move '<' out of the way of incoming 'X'.");pause(250);
+        print("(KEEP THE TYPING CURSOR AT THE BOTTOM OF THE CONSOLE OR IT WONT AUTO SCROLL)");pause(250);
         requireString("Ready? ( type anything to start)");
 
         //length should be over 30

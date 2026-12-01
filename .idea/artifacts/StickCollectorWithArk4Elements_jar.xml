@@ -1,0 +1,9 @@
+<component name="ArtifactManager">
+  <artifact type="jar" name="StickCollectorWithArk4Elements:jar">
+    <output-path>$PROJECT_DIR$/out/artifacts/StickCollectorWithArk4Elements_jar</output-path>
+    <root id="archive" name="StickCollectorWithArk4Elements.jar">
+      <element id="module-output" name="StickCollectorWithArk4Elements" />
+      <element id="extracted-dir" path="$USER_HOME$/Downloads/gson-2.15.0.jar" path-in-jar="/" />
+    </root>
+  </artifact>
+</component>

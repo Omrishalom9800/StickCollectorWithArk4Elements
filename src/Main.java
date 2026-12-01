@@ -11,6 +11,7 @@ import static Methods.RequireInput.*;
 import static Methods.print.*;
 import static RetiredArk4Stuff.FileTampering.*;
 import static RetiredArk4Stuff.CvsAndDataTranslation.*;
+import static Methods.MiniGames.*;
 
 // this should replace the file tampering and cvs methods
 //import static GsonMethods.DataTranslationGsonReplacement.*;
@@ -48,35 +49,35 @@ public class Main {
             System.exit(0);// dont play game, only run test
         }
 
+        if(true) {// make false to remove test
+            // Public Test interface. so teach can easily test the saving
+            int[] threeOptions = new int[3]; // fill out the options for the array
+            for (int i = 0; i < threeOptions.length; i++) {
+                threeOptions[i] = i + 1;
+            }
 
-        // Public Test interface. so teach can easily test the saving
-        int[] threeOptions = new int[3]; // fill out the options for the array
-        for(int i = 0; i<threeOptions.length; i++){
-            threeOptions[i] = i+1;
+            int test = requireInt(threeOptions, "To test ark4 file saving features would you like to" +
+                    "\n 1. I would not like to test file saving. Let me play the game." +
+                    "\n 2. I would like to get sticks in storage, then immediately proceed to game, and experience the game attempt to restore the sticks.(will clear current stored data)" +
+                    "\n 3. I would like to get sticks in storage, then quit out the program, then run program again, select option 1, and experience the game restore the saved sticks.(will clear current stored data)");
+
+            if (test == 2) {
+                giveThreeRandomSticks();
+
+                pause(500); // the pauses are to make the program look like its doing something important
+                print("proceeding...");
+                pause(500);
+            } else if (test == 3) {
+                giveThreeRandomSticks();
+
+                pause(500);
+                print("Ending program. \n Please re-run program and select option 1");
+                System.exit(0);
+            } else {
+                print("Proceeding to game");
+                pause(500);
+            }
         }
-
-        int test = requireInt(threeOptions, "To test ark4 file saving features would you like to"+
-                "\n 1. I would not like to test file saving. Let me play the game."+
-                "\n 2. I would like to get sticks in storage, then immediately proceed to game, and experience the game attempt to restore the sticks.(will clear current stored data)"+
-                "\n 3. I would like to get sticks in storage, then quit out the program, then run program again, select option 1, and experience the game restore the saved sticks.(will clear current stored data)");
-
-        if(test ==2){
-            giveThreeRandomSticks();
-
-            pause(500); // the pauses are to make the program look like its doing something important
-            print("proceeding...");
-            pause(500);
-        } else if(test ==3){
-            giveThreeRandomSticks();
-
-            pause(500);
-            print("Ending program. \n Please re-run program and select option 1");
-            System.exit(0);
-        } else{
-            print("Proceeding to game");
-            pause(500);
-        }
-
 
         //start playing the game
         boolean playing = true; // set to false, to kill the game loop
